@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Question Paper Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Question Paper Generator</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+<label>Upload Syllabus</label>
+<input type="file" name="pdf" required>
+
+<label>University</label>
+<select>
+<option value="" disabled selected>Select University</option>
+<option>RTMNU</option>
+</select>
+
+<label>Subject</label>
+<select name="subject" required>
+<option value="" disabled selected>Select Subject</option>
+<option>Artificial Intelligence</option>
+<option>Machine Learning</option>
+<option>Cyber Security</option>
+<option>Data Science</option>
+</select>
+
+<label>Exam Type</label>
+<select name="exam" required>
+<option value="" disabled selected>Select Exam Type</option>
+<option>Mid Sem</option>
+<option>End Sem</option>
+</select>
+
+<label>Total Marks</label>
+<select name="marks" required>
+<option value="" disabled selected>Select Marks</option>
+<option>30</option>
+<option>50</option>
+<option>60</option>
+<option>100</option>
+</select>
+
+<label>No. of Questions</label>
+<select name="totalq" required>
+<option value="" disabled selected>Select Questions</option>
+<option>5</option>
+<option>8</option>
+<option>10</option>
+<option>12</option>
+</select>
+
+<button type="submit">Generate Question Paper</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

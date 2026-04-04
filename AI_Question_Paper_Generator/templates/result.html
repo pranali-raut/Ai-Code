@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Generated Question Paper</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Generated Question Paper</h1>
+
+<ol>
+
+{% for q in questions %}
+
+<li>{{ q }}</li>
+
+{% endfor %}
+
+</ol>
+
+<br>
+
+<a href="/">Generate Again</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Question Paper</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="paper">
+
+<h2>RASHTRASANT TUKADOJI MAHARAJ NAGPUR UNIVERSITY</h2>
+
+<h3>{{exam}} Examination</h3>
+
+<p><b>Subject:</b> {{subject}}</p>
+
+<div class="top">
+
+<span>Time: 3 Hours</span>
+<span>Total Marks: {{marks}}</span>
+
+</div>
+
+<hr>
+
+<table>
+
+<tr>
+<th>Question</th>
+<th>Difficulty</th>
+<th>Marks</th>
+</tr>
+
+{% for q in questions %}
+
+<tr>
+
+<td><b>Q{{loop.index}}</b> {{q.text}}</td>
+
+<td>{{q.difficulty}}</td>
+
+<td>5</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+<div style="text-align:center;margin-top:20px;">
+
+<button onclick="downloadPaper()" class="download-btn">
+
+Download Question Paper
+
+</button>
+
+</div>
+
+<script>
+
+function downloadPaper(){
+
+window.print();
+
+}
+
+</script>
+
+</body>
+
+</html>

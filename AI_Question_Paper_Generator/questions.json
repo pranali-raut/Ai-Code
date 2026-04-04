@@ -1,0 +1,17 @@
+{
+ "easy":[
+  "Define Artificial Intelligence.",
+  "What is Machine Learning?",
+  "What is a database?"
+ ],
+ "medium":[
+  "Explain the concept of supervised learning.",
+  "What are neural networks?",
+  "Explain data mining."
+ ],
+ "hard":[
+  "Explain how AI can be used in healthcare.",
+  "Discuss ethical issues in AI.",
+  "Explain deep learning architecture."
+ ]
+}
